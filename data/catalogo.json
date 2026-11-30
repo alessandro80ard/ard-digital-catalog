@@ -86,7 +86,7 @@
   },
   {
     "applicazione" : "TUTTI BENZINA E DIESEL",
-    "attiva" : true,
+    "attiva" : false,
     "categoria" : "PRODOTTI TECNICI",
     "codice" : "ROSSO - BLU - GIALLO",
     "dataAggiornamento" : "2026-11-30",

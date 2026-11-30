@@ -52,10 +52,10 @@
   },
   {
     "applicazione" : "***BLACK FRIDAY***",
-    "attiva" : true,
+    "attiva" : false,
     "categoria" : "BLACK FRIDAY",
     "codice" : "***BLACK FRIDAY***",
-    "dataAggiornamento" : "2026-11-25",
+    "dataAggiornamento" : "2026-11-30",
     "id" : 80,
     "immagine" : "assets/img/ard17_80_5e04f57a507e.png",
     "keywords" : "***BLACK FRIDAY***",

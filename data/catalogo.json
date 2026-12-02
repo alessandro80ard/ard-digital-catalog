@@ -984,5 +984,22 @@
     "thumb" : "assets/thumbs/ard17_86_1893d92239a0.png",
     "titolo" : "KIT TAGLIANDO TREVI PER 500 1.2 BZ",
     "validita" : "Ad Esaurimento"
+  },
+  {
+    "applicazione" : "UNIVERSALE",
+    "attiva" : true,
+    "categoria" : "TERGI",
+    "codice" : "Tre.Vi",
+    "dataAggiornamento" : "2026-12-02",
+    "id" : 87,
+    "immagine" : "assets/img/ard17_87_2f95008cdabf.png",
+    "keywords" : "TERGICRISTALLI",
+    "marca" : "Tre.Vi",
+    "motore" : "BZ/DS",
+    "note" : "FINO A REVOCA",
+    "prezzo" : "68,40€",
+    "thumb" : "assets/thumbs/ard17_87_2f95008cdabf.png",
+    "titolo" : "MINI ASSORTIMENTO SPAZZOLE AEROFLAT UNIVERSALI",
+    "validita" : "Ad Esaurimento"
   }
 ]

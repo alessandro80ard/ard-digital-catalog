@@ -17,6 +17,23 @@
     "validita" : "Ad Esaurimento"
   },
   {
+    "applicazione" : "VARIE",
+    "attiva" : true,
+    "categoria" : "FRENANTE",
+    "codice" : "ATE - ZENDRA SYSTEM",
+    "dataAggiornamento" : "2026-12-11",
+    "id" : 89,
+    "immagine" : "assets/img/ard17_89_26cd88305436.png",
+    "keywords" : "MASSE FRENO",
+    "marca" : "ATE - ZENDRA SYSTEM",
+    "motore" : "VARIE",
+    "note" : "KIT FRENO POSTERIORE COMPLETO DI PIATTO PREMONTATO",
+    "prezzo" : "0,01 > 999,00",
+    "thumb" : "assets/thumbs/ard17_89_26cd88305436.png",
+    "titolo" : "MASSE FRENO COMPLETE",
+    "validita" : "Ad Esaurimento"
+  },
+  {
     "applicazione" : "FIAT 500 1.2 BZ 199A4000",
     "attiva" : true,
     "categoria" : "FILTRI",
@@ -1018,22 +1035,5 @@
     "thumb" : "assets/thumbs/ard_ipad_82_9ba7830c19e7.png",
     "titolo" : "BLACK FRIDAY - NGK",
     "validita" : "solo il 06.11.2026"
-  },
-  {
-    "applicazione" : "VARIE",
-    "attiva" : true,
-    "categoria" : "FRENANTE",
-    "codice" : "ATE - ZENDRA SYSTEM",
-    "dataAggiornamento" : "2026-12-11",
-    "id" : 89,
-    "immagine" : "assets/img/ard17_89_26cd88305436.png",
-    "keywords" : "MASSE FRENO",
-    "marca" : "ATE - ZENDRA SYSTEM",
-    "motore" : "VARIE",
-    "note" : "KIT FRENO POSTERIORE COMPLETO DI PIATTO PREMONTATO",
-    "prezzo" : "0,01 > 999,00",
-    "thumb" : "assets/thumbs/ard17_89_26cd88305436.png",
-    "titolo" : "MASSE FRENO COMPLETE",
-    "validita" : "Ad Esaurimento"
   }
 ]

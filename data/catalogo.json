@@ -1052,5 +1052,22 @@
     "thumb" : "assets/thumbs/ard_ipad_82_9ba7830c19e7.png",
     "titolo" : "BLACK FRIDAY - NGK",
     "validita" : "solo il 06.11.2026"
+  },
+  {
+    "applicazione" : "FIAT STELLANTIS MILD HYBRID",
+    "attiva" : true,
+    "categoria" : "LUBRIFICANTI",
+    "codice" : "SEL0W20",
+    "dataAggiornamento" : "2026-12-11",
+    "id" : 91,
+    "immagine" : "assets/img/ard17_91_aeabf189531e.png",
+    "keywords" : "0w20 Mild Hybrid",
+    "marca" : "SELENIA",
+    "motore" : "Mild Hybrid Stellantis",
+    "note" : "Originale Selenia",
+    "prezzo" : "9,98€",
+    "thumb" : "assets/thumbs/ard17_91_aeabf189531e.png",
+    "titolo" : "SELENIA ECO2 PLUS 0W20",
+    "validita" : "Ad Esaurimento"
   }
 ]

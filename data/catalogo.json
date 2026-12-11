@@ -1001,5 +1001,22 @@
     "thumb" : "assets/thumbs/ard_ipad_82_9ba7830c19e7.png",
     "titolo" : "BLACK FRIDAY - NGK",
     "validita" : "solo il 06.11.2026"
+  },
+  {
+    "applicazione" : "Hybrid Toyota",
+    "attiva" : false,
+    "categoria" : "FILTRI",
+    "codice" : "FILTRI",
+    "dataAggiornamento" : "2026-12-11",
+    "id" : 88,
+    "immagine" : "assets/img/ard17_88_7400327c7b62.png",
+    "keywords" : "Hybrid",
+    "marca" : "Toyota",
+    "motore" : "Hybrid",
+    "note" : "Filtri Hybrid quuotazione su richiesta.",
+    "prezzo" : "su richiesta",
+    "thumb" : "assets/thumbs/ard17_88_7400327c7b62.png",
+    "titolo" : "FILTRI BATTERIA HYBRID TOYOTA",
+    "validita" : "Ad Esaurimento"
   }
 ]
